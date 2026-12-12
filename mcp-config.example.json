@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "uk-companies-house": {
+      "url": "https://mcp.apify.com/?actors=rilafish/uk-companies-house-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
