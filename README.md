@@ -1,5 +1,9 @@
 # UK Companies House KYB, Directors & Beneficial Owners MCP
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fuk--companies--house--leads--mcp-purple)](https://apify.com/rilafish/uk-companies-house-leads-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/uk-companies-house-leads-mcp/badge)](https://glama.ai/mcp/servers/RilaFish/uk-companies-house-leads-mcp)
+
 Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wrapping the hosted Apify Actor [`rilafish/uk-companies-house-leads-mcp`](https://apify.com/rilafish/uk-companies-house-leads-mcp).
 
 Search and enrich official GOV.UK Companies House records by **exact company numbers**, **keywords**, **5-digit UK SIC codes**, **registered office location**, **company status**, **entity type**, or **incorporation date range** — returning active directors, beneficial owners (PSCs), overdue filing alerts, KYB compliance flags, and AI-ready Markdown dossiers without needing a Companies House API key.
@@ -23,30 +27,40 @@ Add to Claude Desktop, Cursor, Claude Code, or Windsurf (see [`mcp-config.exampl
 }
 ```
 
-### 2. Local Stdio MCP Server
+### 2. Local Stdio MCP Server (Zero Clone via `npx`)
 
-```bash
-APIFY_TOKEN="YOUR_APIFY_TOKEN" node bin/cli.mjs --mcp
+```json
+{
+  "mcpServers": {
+    "uk-companies-house-stdio": {
+      "command": "npx",
+      "args": ["-y", "github:RilaFish/uk-companies-house-leads-mcp", "--mcp"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
 ```
 
-Or run via Docker:
+Or run directly via Docker:
 
 ```bash
 docker build -t uk-companies-house-leads-mcp .
 docker run -i --rm -e APIFY_TOKEN="YOUR_APIFY_TOKEN" uk-companies-house-leads-mcp
 ```
 
-### 3. CLI Usage
+### 3. CLI Usage (Zero Clone via `npx`)
 
 ```bash
 # Search active London fintech companies with directors & PSCs
-APIFY_TOKEN="YOUR_APIFY_TOKEN" node bin/cli.mjs --name-includes fintech --location London --max-items 5 --markdown
+APIFY_TOKEN="YOUR_APIFY_TOKEN" npx -y github:RilaFish/uk-companies-house-leads-mcp --name-includes fintech --location London --max-items 5 --markdown
 
 # Instant KYB dossier lookup by UK company number
-APIFY_TOKEN="YOUR_APIFY_TOKEN" node bin/cli.mjs --company-numbers 08480771,08804411
+APIFY_TOKEN="YOUR_APIFY_TOKEN" npx -y github:RilaFish/uk-companies-house-leads-mcp --company-numbers 08480771,08804411
 
 # Filter by multiple 5-digit UK SIC codes and export 1 flat row per director
-APIFY_TOKEN="YOUR_APIFY_TOKEN" node bin/cli.mjs --sic 62012,62020 --types ltd,llp --one-row-per-director --max-items 25
+APIFY_TOKEN="YOUR_APIFY_TOKEN" npx -y github:RilaFish/uk-companies-house-leads-mcp --sic 62012,62020 --types ltd,llp --one-row-per-director --max-items 25
 ```
 
 See [`examples/fetch_uk_kyb_leads.mjs`](./examples/fetch_uk_kyb_leads.mjs) for a programmatic Node.js example.
@@ -69,6 +83,13 @@ See [`examples/fetch_uk_kyb_leads.mjs`](./examples/fetch_uk_kyb_leads.mjs) for a
 ```bash
 npm test
 ```
+
+## Try Online on Glama
+
+View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaFish/uk-companies-house-leads-mcp) where you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Related B2B MCP Servers & Data Tools
 

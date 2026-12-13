@@ -1,5 +1,6 @@
 {
   "name": "uk-companies-house-leads-mcp",
+  "mcpName": "io.github.RilaFish/uk-companies-house-leads-mcp",
   "version": "1.0.0",
   "description": "Zero-dependency CLI & Stdio MCP Server for UK Companies House KYB, Active Directors & Beneficial Owners (PSCs) powered by Apify.",
   "type": "module",
@@ -8,6 +9,15 @@
   "bin": {
     "uk-companies-house-mcp": "bin/cli.mjs"
   },
+  "files": [
+    "bin",
+    "examples",
+    "glama.json",
+    "LICENSE",
+    "mcp-config.example.json",
+    "README.md",
+    "server.json"
+  ],
   "scripts": {
     "start": "node bin/cli.mjs --mcp",
     "test": "node --test tests/*.test.js"
