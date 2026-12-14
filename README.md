@@ -8,6 +8,8 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Search and enrich official GOV.UK Companies House records by **exact company numbers**, **keywords**, **5-digit UK SIC codes**, **registered office location**, **company status**, **entity type**, or **incorporation date range** — returning active directors, beneficial owners (PSCs), overdue filing alerts, KYB compliance flags, and AI-ready Markdown dossiers without needing a Companies House API key.
 
+![UK Companies House KYB, Directors and Beneficial Owners MCP Preview](https://rilafish.github.io/assets/previews/uk-companies-house-leads-mcp-preview.png)
+
 ## Quick Start
 
 ### 1. Hosted Apify MCP (Recommended — Zero Local Install)
