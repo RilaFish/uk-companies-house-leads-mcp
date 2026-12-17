@@ -1,5 +1,7 @@
 # UK Companies House KYB, Directors & Beneficial Owners MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rilafish-uk-companies-house-leads-mcp-715ac569/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rilafish-uk-companies-house-leads-mcp-715ac569)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Apify Actor](https://img.shields.io/badge/Apify-rilafish%2Fuk--companies--house--leads--mcp-purple)](https://apify.com/rilafish/uk-companies-house-leads-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/RilaFish/uk-companies-house-leads-mcp/badge)](https://glama.ai/mcp/servers/RilaFish/uk-companies-house-leads-mcp)
