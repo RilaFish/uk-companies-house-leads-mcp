@@ -106,12 +106,12 @@ export const TOOL_DEFINITIONS = [
                 onlyNew: {
                     type: 'boolean',
                     default: false,
-                    description: 'Skip companies delivered in earlier runs using persistent stateKey.',
+                    description: 'Skip companies delivered in earlier runs using persistent stateStoreName.',
                 },
-                stateKey: {
+                stateStoreName: {
                     type: 'string',
                     default: 'companies-house-seen-v1',
-                    description: 'Deduplication Key-Value Store record key when onlyNew=true.',
+                    description: 'Deduplication Key-Value Store state identifier when onlyNew=true.',
                 },
             },
         },
@@ -167,7 +167,7 @@ OPTIONS:
   --no-pscs                   Skip beneficial owners (PSCs) enrichment
   --one-row-per-director      Emit one flat row per director
   --only-new                  Skip companies seen in earlier runs
-  --state-key <key>           Deduplication state key (default: companies-house-seen-v1)
+  --state-store-name <name>   Deduplication state identifier (default: companies-house-seen-v1)
   --markdown                  Print markdownBrief summaries instead of raw JSON
   --help, -h                  Show this help
 
@@ -265,8 +265,9 @@ export function parseCliArgs(argv) {
             case '--only-new':
                 opts.input.onlyNew = true;
                 break;
+            case '--state-store-name':
             case '--state-key':
-                opts.input.stateKey = next();
+                opts.input.stateStoreName = next();
                 break;
             default:
                 break;
