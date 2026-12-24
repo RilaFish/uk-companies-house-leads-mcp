@@ -8,7 +8,7 @@ Zero-dependency Node.js CLI and stdio **Model Context Protocol (MCP)** server wr
 
 Search and enrich official GOV.UK Companies House records by **exact company numbers**, **keywords**, **5-digit UK SIC codes**, **registered office location**, **company status**, **entity type**, or **incorporation date range** — returning active directors, beneficial owners (PSCs), overdue filing alerts, KYB compliance flags, and AI-ready Markdown dossiers without needing a Companies House API key.
 
-![UK Companies House KYB, Directors and Beneficial Owners MCP Preview](https://rilafish.github.io/assets/previews/uk-companies-house-leads-mcp-preview.png)
+![UK Companies House KYB, Directors and Beneficial Owners MCP Preview](https://rilafish.dev/assets/previews/uk-companies-house-leads-mcp-preview.png)
 
 ## Quick Start
 
@@ -105,7 +105,7 @@ View this server on the [Glama MCP Directory](https://glama.ai/mcp/servers/RilaF
 | **Google Patents & Prior-Art Claims MCP** | `$5.00 / 1K patents` | [Apify Store](https://apify.com/rilafish/google-patents-prior-art-mcp) | [GitHub](https://github.com/RilaFish/google-patents-prior-art-mcp) | `https://mcp.apify.com/?actors=rilafish/google-patents-prior-art-mcp` |
 | **SEC Form D Startup Funding & VC Deal Leads MCP** | `$4.00 / 1K filings` | [Apify Store](https://apify.com/rilafish/sec-form-d-funding-leads-mcp) | [GitHub](https://github.com/RilaFish/sec-form-d-funding-leads-mcp) | `https://mcp.apify.com/?tools=rilafish/sec-form-d-funding-leads-mcp` |
 
-Explore all 7 RilaFish MCP servers and the interactive 1-click MCP config generator at **[rilafish.github.io](https://rilafish.github.io/)**.
+Explore all 7 RilaFish MCP servers and the interactive 1-click MCP config generator at **[rilafish.dev](https://rilafish.dev/)**.
 
 ## Links & License
 
